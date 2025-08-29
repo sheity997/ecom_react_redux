@@ -2,6 +2,10 @@
   font-family: Arial, sans-serif;
 }
 
+body{
+    background-color: rgb(119, 119, 119)
+}
+
 .app-title {
   text-align: center;
 }
